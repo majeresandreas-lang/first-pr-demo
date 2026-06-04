@@ -6,6 +6,6 @@ A small demo project to practice opening pull requests.
 
 Clone the repo and explore the files.
 
-## Contibuteing
+## Contributing
 
 We welcome contributions! Please open an issue or pull request.
